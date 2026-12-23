@@ -181,10 +181,12 @@ cython_debug/
 .cursorindexingignore
 
 # Dataset
-data/
+data/*
+!data/.gitkeep
 
 # Generated results
-results/
+results/*
+!results/.gitkeep
 
 # Jupyter
 .ipynb_checkpoints/
